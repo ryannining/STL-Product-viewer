@@ -1,0 +1,5 @@
+{
+  "name": "QuadView STL Studio",
+  "description": "A professional 4-viewport STL viewer with parallel projection, auto-sizing, and screenshot history.",
+  "requestFramePermissions": []
+}
